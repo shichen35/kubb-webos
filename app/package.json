@@ -12,7 +12,7 @@
     "proxy": "node ../service/com.kubb.app.service/service.js"
   },
   "dependencies": {
-    "hls.js": "^1.7.4",
+    "hls.js": "^1.7.5",
     "react": "^19.3.0",
     "react-dom": "^19.3.1"
   },
